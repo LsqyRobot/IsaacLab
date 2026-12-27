@@ -170,3 +170,19 @@ If you use Isaac Lab in your research, please cite the technical report:
 
 Isaac Lab development initiated from the [Orbit](https://isaac-orbit.github.io/) framework.
 We gratefully acknowledge the authors of Orbit for their foundational contributions.
+
+---
+
+## Go2 self-righting integration (recommended branch `go2-getup-isaaclab31`)
+
+This branch is based on Isaac Lab v3.1.0 and adds **only the validated Go2 self-righting
+function** under [`go2_getup_training/`](go2_getup_training/README.md):
+
+- final checkpoint with 94.5% strict standing success across 24 terrain × pose scenarios,
+  plus an optional slower-recovery variant (90.9% success, gentler 54.3%);
+- self-righting training/evaluation/playback scripts, Go2 USD assets, docs, videos and eval reports;
+- 4096-environment easy-to-hard curriculum and the slow speed-cap fine-tune code.
+
+Blind walking is intentionally excluded from this branch because the gait is not
+yet satisfactory; it remains on experimental branch `go2-locomotion-isaaclab31`
+(not recommended).  The original `release/3.0.0-beta2` branch is untouched.
