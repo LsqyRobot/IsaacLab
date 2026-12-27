@@ -11,10 +11,13 @@ This branch integrates **only the self-righting (翻身站立) work**:
 evaluations and videos.  `go2_getup/external_callback.py` imports only
 `go2_getup`, so this branch has no dependency on `go2_locomotion`.
 
-The blind-walking work is intentionally **not included** here.  It remains on the
-earlier experimental branch `go2-locomotion-isaaclab31` (pushed earlier at commit
-`a29f982` with docs follow-up `0cd98bd`); that branch is not recommended for use.
-The fork's original `release/3.0.0-beta2` branch was never modified.
+The blind-walking work is intentionally **not included** here.  The earlier
+experimental branch `go2-locomotion-isaaclab31` has been **deleted** from the fork
+because the user did not like those gait versions.  Only the latest natural-trot
+v5 walking experiment remains in the original local workspace (not integrated
+into this branch).  The fork's original `release/3.0.0-beta2` branch was never
+modified.  Current remote branches are `go2-getup-isaaclab31` and
+`release/3.0.0-beta2` only.
 
 ## Included
 

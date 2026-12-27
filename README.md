@@ -184,5 +184,5 @@ function** under [`go2_getup_training/`](go2_getup_training/README.md):
 - 4096-environment easy-to-hard curriculum and the slow speed-cap fine-tune code.
 
 Blind walking is intentionally excluded from this branch because the gait is not
-yet satisfactory; it remains on experimental branch `go2-locomotion-isaaclab31`
-(not recommended).  The original `release/3.0.0-beta2` branch is untouched.
+yet satisfactory; the earlier experimental branch `go2-locomotion-isaaclab31` was
+deleted on the user's request.  The original `release/3.0.0-beta2` branch is untouched.

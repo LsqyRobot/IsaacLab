@@ -96,6 +96,6 @@ $ps = "$env:SystemRoot\System32\WindowsPowerShell\v1.0\powershell.exe"
 [慢速版视频](artifacts/video/go2_getup_slow_demo.mp4)、
 [快慢对比动图](artifacts/video/go2_getup_fast_vs_slow_preview.gif)。
 
-> 本目录由原工作区的自起身部分整理而来；未将盲走实验纳入此分支。盲走实验曾保存在
-> 分支 `go2-locomotion-isaaclab31`，目前不作为推荐交付；原 fork 的
-> `release/3.0.0-beta2` 分支也未改动。同步细节见 [SYNC.md](SYNC.md)。
+> 本目录由原工作区的自起身部分整理而来；未将盲走实验纳入此分支。旧盲走实验分支
+> `go2-locomotion-isaaclab31` 已删除；原 fork 的 `release/3.0.0-beta2` 分支未改动。
+> 同步细节见 [SYNC.md](SYNC.md)。
